@@ -1,0 +1,14 @@
+# Node / React / Vite
+frontend/node_modules/
+
+# Build output
+frontend/dist/
+
+# Vite cache
+frontend/.vite/
+
+# Frontend coverage
+frontend/coverage/
+
+# ESLint cache
+frontend/.eslintcache
